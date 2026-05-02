@@ -1,0 +1,6 @@
+@import url(https://fonts.google.com/specimen/Red+Hat+Text);
+@import "tailwindcss";
+
+@theme {
+  --font-red_hat: 'Red Hat Text', system-ui, sans-serif;
+}
